@@ -1,0 +1,8 @@
+fastf1
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+python-dotenv
